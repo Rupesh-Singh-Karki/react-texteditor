@@ -1,0 +1,123 @@
+/* FontSelector styles */
+.font-selector-container {
+  position: relative;
+  display: inline-block;
+}
+
+.font-selector-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  min-width: 120px;
+  justify-content: space-between;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+
+.font-selector-button:hover {
+  border-color: #9ca3af;
+  background: #f9fafb;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.font-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 240px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  max-height: 320px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.font-menu-section {
+  padding: 8px 0;
+}
+
+.font-menu-section:not(:last-child) {
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.font-menu-header {
+  padding: 8px 16px 4px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.font-menu-item {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+
+.font-menu-item:hover {
+  background: #f9fafb;
+}
+
+.font-selector-button {
+  height: 36px;
+  box-sizing: border-box;
+}
+
+.font-menu-item.active {
+  background: #eff6ff;
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+.font-menu-divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 8px 0;
+}
+
+.font-upload-button {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px dashed #ccc;
+  background: #fafafa;
+  color: #666;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+  transition: all 0.2s;
+  margin: 4px 12px;
+}
+
+.font-upload-button:hover {
+  border-color: #999;
+  background: #f0f0f0;
+}
+
+.font-upload-hint {
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+  margin-top: 4px;
+  padding: 0 12px;
+}

@@ -1,0 +1,15 @@
+/* PageContainer styles */
+.page-container {
+  width: 100%;
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-content {
+  position: relative;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}

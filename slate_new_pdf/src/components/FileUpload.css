@@ -1,0 +1,28 @@
+/* FileUpload styles */
+.upload-btn {
+  padding: 8px 12px;
+  border: 1px solid #10b981;
+  background-color: #10b981;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  min-width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-btn:hover {
+  background-color: #059669;
+  border-color: #059669;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(16, 185, 129, 0.3);
+}
+
+.upload-btn:active {
+  transform: translateY(1px);
+}

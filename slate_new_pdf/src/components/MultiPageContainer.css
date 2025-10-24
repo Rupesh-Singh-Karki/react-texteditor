@@ -1,0 +1,86 @@
+/* MultiPageContainer styles */
+.multi-page-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f5f7fa;
+  min-height: calc(100vh - 72px);
+  padding: 40px 20px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+.pages-layer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.page-shell {
+  position: relative;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+
+.content-continuous {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.content-continuous > div {
+  pointer-events: auto;
+}
+
+.content-continuous [data-slate-editor] {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+  min-height: 100%;
+}
+
+.content-continuous [data-slate-editor] > * {
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+/* Ensure cursor is always visible */
+.content-continuous [data-slate-editor]:focus-within {
+  scroll-margin: 100px;
+}
+
+/* Ensure images respect container width */
+.content-continuous img {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* Prevent text from being selected in masked areas */
+.content-continuous [data-slate-node="element"] {
+  user-select: text;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+}
+
+.page-info {
+  margin-top: 24px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 16px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
